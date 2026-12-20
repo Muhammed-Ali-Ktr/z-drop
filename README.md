@@ -77,3 +77,7 @@ Signaling checks exact WebSocket origins, limits message and session sizes, appl
 - `npm run build && npm run test:browser` runs the actual built app against Chrome and Edge installed on the host. Set `Z_DROP_CHROME_CHANNEL` or `Z_DROP_SECOND_CHANNEL` to alternate installed Chromium channels. The browser test verifies file sizes and hashes independently after downloading.
 - Run `npm run test:browser -- --large` for the 5 GiB browser case. The local browser profile, test directory, and downloads need enough space for multiple copies.
 - See the [physical device test procedure](docs/device-testing.md) for Android, iPhone, desktop and cross-network checks.
+
+## License
+
+z-drop is released under the [MIT License](LICENSE).
